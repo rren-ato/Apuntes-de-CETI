@@ -30,6 +30,7 @@ Aprovechamiento de debilidades identificadas para obtener acceso o control del s
 ## ANALISIS POST-EXPLOTACION:
 Evaluacion de sistemas comprometidospara reunir informacion adicional y mitigar el daño.
 <hr>
+
 # ESTAS METODOLOGIAS SON FUDAMENTALES PARA FORTALECER LA SEGURIDAD DE LAS ORGANIZACIONES Y PREVENIR CIBERATAQUES
 
 
