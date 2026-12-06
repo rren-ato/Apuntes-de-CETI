@@ -25,4 +25,11 @@ Identificacion de debilidades conocidas en software y sistemas.
 ## INGENIERIA SOCIAL:
 Utilizar técnicas psicológicas/sociales para engañar a los usuarios y obtener información o permisos.
 Un software es vulnerable si es que existen parches y no se aplican o tienes una versión muy antigua
+## EXPLOTACION DE VULNERABILIDADES:
+Aprovechamiento de debilidades identificadas para obtener acceso o control del sistema.
+## ANALISIS POST-EXPLOTACION:
+Evaluacion de sistemas comprometidospara reunir informacion adicional y mitigar el daño.
+<hr>
+# ESTAS METODOLOGIAS SON FUDAMENTALES PARA FORTALECER LA SEGURIDAD DE LAS ORGANIZACIONES Y PREVENIR CIBERATAQUES
+
 
