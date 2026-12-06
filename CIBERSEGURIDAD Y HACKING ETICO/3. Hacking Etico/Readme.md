@@ -69,6 +69,9 @@ AMBOS PUERTOS SON VULNERABLES POR ENDE SE DEBEN PROTEGER
 
 # IDENTIFICACION DE PUERTOS
 <img width="1200" height="595" alt="image" src="https://github.com/user-attachments/assets/19450ef1-48e9-4011-897e-9bfb0b4945b4" />
+<img width="1182" height="435" alt="image" src="https://github.com/user-attachments/assets/442dd032-9290-4686-b734-86947afc3b15" />
+
+
 
 
 
