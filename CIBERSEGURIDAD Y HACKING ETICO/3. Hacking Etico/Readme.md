@@ -75,7 +75,10 @@ AMBOS PUERTOS SON VULNERABLES POR ENDE SE DEBEN PROTEGER
 <img width="1210" height="560" alt="image" src="https://github.com/user-attachments/assets/c8b8363f-5da0-4ffe-9907-7424c723c5d4" />
 
 
-
+# TIPOS DE ESCANEO
+<img width="1241" height="616" alt="image" src="https://github.com/user-attachments/assets/7a1f5391-8894-4abe-a2ba-b747175beba5" />
+# TECNICAS DE ESCANEO
+<img width="1232" height="611" alt="image" src="https://github.com/user-attachments/assets/5b35cd3a-9953-424d-a843-a2c52930a548" />
 
 
 
