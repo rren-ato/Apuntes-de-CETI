@@ -33,5 +33,12 @@ Evaluacion de sistemas comprometidospara reunir informacion adicional y mitigar 
 <hr>
 
 # ESTAS METODOLOGIAS SON FUDAMENTALES PARA FORTALECER LA SEGURIDAD DE LAS ORGANIZACIONES Y PREVENIR CIBERATAQUES
+<hr>
+
+<img width="1207" height="482" alt="image" src="https://github.com/user-attachments/assets/d4ab2d14-c7b6-4bc4-a21e-a2e846d54eb1" />
+<img width="1017" height="432" alt="image" src="https://github.com/user-attachments/assets/9dc5c92a-1b3a-4228-b058-91610e31725b" />
+
+
+
 
 
