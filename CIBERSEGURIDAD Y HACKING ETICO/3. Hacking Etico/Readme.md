@@ -40,6 +40,8 @@ Evaluacion de sistemas comprometidospara reunir informacion adicional y mitigar 
 <hr>
 
 <img width="1151" height="622" alt="image" src="https://github.com/user-attachments/assets/f00f3659-b2de-4ff9-983f-95e48f4b65d5" />
+<img width="1197" height="612" alt="image" src="https://github.com/user-attachments/assets/b140ef82-8b86-427c-b6db-d2a48a32694f" />
+<hr>
 
 
 
