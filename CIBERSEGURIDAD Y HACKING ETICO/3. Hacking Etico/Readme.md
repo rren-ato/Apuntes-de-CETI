@@ -8,8 +8,21 @@
   <img width="1437" height="476" alt="image" src="https://github.com/user-attachments/assets/31d6b76e-6e93-4e69-bd28-fdc58223f2ee" />
 </div>
 
-# CONOCIMIENTO QUE TIPO DE DATA A PROTEFER 
+## CONOCIMIENTO QUE TIPO DE DATA A PROTEFER 
 <div align="center">
   <img width="1347" height="462" alt="image" src="https://github.com/user-attachments/assets/9813ccc3-15e8-4cbb-b617-d9639d6198e5" />
 </div>
+
+# METODOLOGIA DE HACKING ETICO
+Las metodologías incluyen varias fases y técnicas que permiten  los hackers identificar y corregir vulnerabilidades en sistemas.
+(ejemplo del ataque externo por interbanck: atraves de keys de cuentas de nivel administrador)
+### DIFERENCIAR QUE UN ATAQUE FISICO ES UNO DONDE UNO DIRECTAMENTE TIENE CONTACTO CON EL SERVIDOR O BASE DE DATOS - AQUI NO HAY FORMA DE PROTEGERSE
+
+## PENETRACION DE RED:
+Acceso autorizado a redes y sstemas para detectar vulnerabilidades.
+## ESCANEO DE VULNERABILIDADES:
+Identificacion de debilidades conocidas en software y sistemas.
+## INGENIERIA SOCIAL:
+Utilizar técnicas psicológicas/sociales para engañar a los usuarios y obtener información o permisos.
+Un software es vulnerable si es que existen parches y no se aplican o tienes una versión muy antigua
 
